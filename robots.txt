@@ -1,0 +1,28 @@
+# 西安永瑞信息科技有限公司官网 robots.txt
+# 允许百度、谷歌、必应、360、搜狗爬虫
+
+User-agent: *
+Allow: /
+
+User-agent: Baiduspider
+Allow: /
+Crawl-delay: 1
+
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: 360Spider
+Allow: /
+
+User-agent: Sogou web spider
+Allow: /
+
+# 禁止爬取无意义路径
+Disallow: /css/
+Disallow: /js/
+Disallow: /images/private/
+
+Sitemap: https://www.yongruisoft.com/sitemap.xml
